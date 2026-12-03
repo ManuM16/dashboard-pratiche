@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "exportedAt": "2026-12-03T09:37:25.087Z",
+  "exportedAt": "2026-12-03T09:37:27.650Z",
   "panels": [
     {
       "id": 1,
@@ -285,49 +285,6 @@
       ],
       "nuova": "393,00",
       "rows": 10,
-      "liquidita": ""
-    },
-    {
-      "id": 8,
-      "name": "",
-      "numPratica": "",
-      "redditi": [
-        {
-          "desc": "",
-          "importo": "1290,00"
-        }
-      ],
-      "rate": [
-        {
-          "tipo": "",
-          "istituto": "",
-          "ruolo": "intestatario",
-          "importo": "66,00",
-          "scadenza": "",
-          "debitoRes": "",
-          "stato": ""
-        },
-        {
-          "tipo": "",
-          "istituto": "",
-          "ruolo": "intestatario",
-          "importo": "",
-          "scadenza": "",
-          "debitoRes": "",
-          "stato": ""
-        },
-        {
-          "tipo": "",
-          "istituto": "",
-          "ruolo": "intestatario",
-          "importo": "",
-          "scadenza": "",
-          "debitoRes": "",
-          "stato": ""
-        }
-      ],
-      "nuova": "391,00",
-      "rows": 5,
       "liquidita": ""
     }
   ],
