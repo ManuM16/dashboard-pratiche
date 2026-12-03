@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "exportedAt": "2026-12-03T09:57:07.835Z",
+  "exportedAt": "2026-12-03T10:09:07.575Z",
   "panels": [
     {
       "id": 1,
@@ -328,7 +328,16 @@
       ],
       "nuova": "81,00",
       "rows": 5
+    },
+    {
+      "id": 10,
+      "name": "",
+      "numPratica": "",
+      "redditi": [],
+      "rate": [],
+      "nuova": "",
+      "rows": 5
     }
   ],
-  "nextId": 10
+  "nextId": 11
 }
