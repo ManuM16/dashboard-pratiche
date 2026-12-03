@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "exportedAt": "2026-12-03T09:37:43.732Z",
+  "exportedAt": "2026-12-03T09:37:47.944Z",
   "panels": [
     {
       "id": 1,
@@ -291,7 +291,12 @@
       "id": 9,
       "name": "Montis Matteo",
       "numPratica": "",
-      "redditi": [],
+      "redditi": [
+        {
+          "desc": "",
+          "importo": "24"
+        }
+      ],
       "rate": [],
       "nuova": "",
       "rows": 5
