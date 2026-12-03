@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "exportedAt": "2026-12-03T08:53:08.486Z",
+  "exportedAt": "2026-12-03T08:53:11.116Z",
   "panels": [
     {
       "id": 1,
@@ -253,7 +253,7 @@
           "importo": "",
           "scadenza": "",
           "debitoRes": "",
-          "stato": "est"
+          "stato": ""
         }
       ],
       "nuova": "221,00",
