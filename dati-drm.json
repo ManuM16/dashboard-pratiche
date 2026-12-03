@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "exportedAt": "2026-12-03T08:56:33.777Z",
+  "exportedAt": "2026-12-03T08:56:36.162Z",
   "panels": [
     {
       "id": 1,
@@ -254,10 +254,19 @@
           "scadenza": "",
           "debitoRes": "",
           "stato": ""
+        },
+        {
+          "tipo": "",
+          "istituto": "",
+          "ruolo": "intestatario",
+          "importo": "438",
+          "scadenza": "",
+          "debitoRes": "",
+          "stato": ""
         }
       ],
       "nuova": "393,00",
-      "rows": 7,
+      "rows": 8,
       "liquidita": ""
     },
     {
