@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "exportedAt": "2026-12-03T10:09:10.250Z",
+  "exportedAt": "2026-12-03T10:09:13.371Z",
   "panels": [
     {
       "id": 1,
@@ -331,9 +331,14 @@
     },
     {
       "id": 10,
-      "name": "Demontis S",
+      "name": "Demontis Stefano",
       "numPratica": "",
-      "redditi": [],
+      "redditi": [
+        {
+          "desc": "",
+          "importo": "32"
+        }
+      ],
       "rate": [],
       "nuova": "",
       "rows": 5
