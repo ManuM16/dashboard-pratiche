@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "exportedAt": "2026-12-03T09:36:47.914Z",
+  "exportedAt": "2026-12-03T09:37:22.107Z",
   "panels": [
     {
       "id": 1,
@@ -285,71 +285,6 @@
       ],
       "nuova": "393,00",
       "rows": 10,
-      "liquidita": ""
-    },
-    {
-      "id": 6,
-      "name": "Enrico Mura",
-      "numPratica": "5113332301 ",
-      "redditi": [
-        {
-          "desc": "",
-          "importo": "3642,00"
-        },
-        {
-          "desc": "",
-          "importo": ""
-        }
-      ],
-      "rate": [
-        {
-          "tipo": "",
-          "istituto": "",
-          "ruolo": "intestatario",
-          "importo": "1005,00",
-          "scadenza": "",
-          "debitoRes": "",
-          "stato": ""
-        },
-        {
-          "tipo": "",
-          "istituto": "",
-          "ruolo": "intestatario",
-          "importo": "325,00",
-          "scadenza": "",
-          "debitoRes": "",
-          "stato": "est"
-        },
-        {
-          "tipo": "",
-          "istituto": "",
-          "ruolo": "intestatario",
-          "importo": "22,00",
-          "scadenza": "",
-          "debitoRes": "",
-          "stato": "no"
-        },
-        {
-          "tipo": "",
-          "istituto": "",
-          "ruolo": "intestatario",
-          "importo": "24,00",
-          "scadenza": "",
-          "debitoRes": "",
-          "stato": "no"
-        },
-        {
-          "tipo": "",
-          "istituto": "",
-          "ruolo": "intestatario",
-          "importo": "",
-          "scadenza": "",
-          "debitoRes": "",
-          "stato": ""
-        }
-      ],
-      "nuova": "556,00",
-      "rows": 5,
       "liquidita": ""
     },
     {
