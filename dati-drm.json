@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "exportedAt": "2026-12-03T08:56:25.378Z",
+  "exportedAt": "2026-12-03T08:56:26.848Z",
   "panels": [
     {
       "id": 1,
@@ -239,7 +239,7 @@
         },
         {
           "tipo": "",
-          "istituto": "",
+          "istituto": "DB",
           "ruolo": "intestatario",
           "importo": "188,00",
           "scadenza": "",
