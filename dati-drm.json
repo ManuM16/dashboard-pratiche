@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "exportedAt": "2026-12-14T09:37:49.902Z",
+  "exportedAt": "2026-12-14T09:37:51.620Z",
   "panels": [
     {
       "id": 1,
@@ -263,7 +263,7 @@
     {
       "id": 9,
       "name": "RAGAZZO GIUSEPPE",
-      "numPratica": "5152049301 ",
+      "numPratica": "5152049301",
       "redditi": [
         {
           "desc": "",
