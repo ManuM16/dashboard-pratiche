@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "exportedAt": "2026-12-16T14:47:33.070Z",
+  "exportedAt": "2026-12-16T14:47:37.808Z",
   "panels": [
     {
       "id": 1,
@@ -256,7 +256,7 @@
           "stato": ""
         }
       ],
-      "nuova": "615",
+      "nuova": "615,00",
       "rows": 6,
       "liquidita": ""
     },
