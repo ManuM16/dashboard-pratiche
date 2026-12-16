@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "exportedAt": "2026-12-16T08:37:58.360Z",
+  "exportedAt": "2026-12-16T08:38:08.825Z",
   "panels": [
     {
       "id": 1,
@@ -51,12 +51,12 @@
     },
     {
       "id": 3,
-      "name": "Pileri Mich",
+      "name": "Pileri Michele",
       "numPratica": "5100991301 ",
       "redditi": [
         {
           "desc": "",
-          "importo": "4482,00"
+          "importo": "15"
         },
         {
           "desc": "",
