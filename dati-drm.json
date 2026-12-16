@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "exportedAt": "2026-12-16T14:47:19.471Z",
+  "exportedAt": "2026-12-16T14:47:28.971Z",
   "panels": [
     {
       "id": 1,
@@ -197,12 +197,12 @@
     },
     {
       "id": 5,
-      "name": "Pi",
+      "name": "Piga",
       "numPratica": "",
       "redditi": [
         {
           "desc": "",
-          "importo": "2034,00"
+          "importo": "253"
         },
         {
           "desc": "",
