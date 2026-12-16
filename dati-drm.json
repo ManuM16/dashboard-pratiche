@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "exportedAt": "2026-12-16T14:48:22.808Z",
+  "exportedAt": "2026-12-16T14:48:30.019Z",
   "panels": [
     {
       "id": 1,
@@ -241,7 +241,7 @@
           "tipo": "",
           "istituto": "",
           "ruolo": "intestatario",
-          "importo": "",
+          "importo": "604",
           "scadenza": "",
           "debitoRes": "",
           "stato": ""
