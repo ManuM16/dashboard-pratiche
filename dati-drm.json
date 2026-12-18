@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "exportedAt": "2026-12-18T13:40:57.541Z",
+  "exportedAt": "2026-12-18T13:41:00.822Z",
   "panels": [
     {
       "id": 1,
@@ -271,7 +271,7 @@
         },
         {
           "desc": "",
-          "importo": "873"
+          "importo": "873,00"
         }
       ],
       "rate": [
